@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/*.py": {
+      "runtime": "python3.9"
+    }
+  },
+  "routes": [
+    { "src": "/", "dest": "/api/api.py" },
+    { "src": "/api", "dest": "/api/api.py" },
+    { "src": "/script.js", "dest": "/script.js" }
+  ],
+  "env": {
+    "BOT_TOKEN": "@8211111180:AAFkOZqZCAM_gKsi6JWDWejXzhgOAymKTkw",
+    "ADMIN_CHAT_ID": "@6865071834"
+  }
+}
